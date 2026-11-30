@@ -1,0 +1,31 @@
+{
+  "_note": "Contenus d'exemple de la première tentative, à remplacer par les vrais.",
+  "postits": [
+    { "texte": "Une newsletter par site ?", "couleur": "jaune" },
+    { "texte": "Console cachée pour taper des codes", "couleur": "vert" },
+    { "texte": "Des soucoupes qui passent… rarement", "couleur": "rose" },
+    { "texte": "Thème Neurone", "couleur": "bleu" }
+  ],
+  "brouillons": [
+    {
+      "titre": "Le Scriptorium",
+      "date": "30 nov. 2026",
+      "texte": "Au départ, c’était juste un thème « bureau en désordre ». Puis c’est devenu une salle entière, avec des zones qui s’allument au fil du temps. Ce brouillon-là, on ne l’a pas jeté."
+    },
+    {
+      "titre": "Une lettre par site",
+      "date": "30 nov. 2026",
+      "texte": "Une lettre pour le Codex, une pour l’Observatoire, une pour le Labo, et une pour les idées pas encore mûres. Celle-ci s’appellera Le Brouillon."
+    },
+    {
+      "titre": "[Titre d’un brouillon]",
+      "date": "[date]",
+      "texte": "[Texte du brouillon froissé, à remplacer.]"
+    }
+  ],
+  "publications": [
+    { "titre": "[Publication 1]", "lien": "https://codexmental.com" },
+    { "titre": "[Publication 2]", "lien": "https://codexmental.com" },
+    { "titre": "[Publication 3]", "lien": "https://codexmental.com" }
+  ]
+}

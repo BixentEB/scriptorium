@@ -1,0 +1,65 @@
+{
+  "_note": "Etat des zones du Scriptorium. etat = \"actif\" ou \"verrouille\". Pour débloquer une zone, passe son etat à \"actif\".",
+  "zones": [
+    {
+      "id": "bureau",
+      "nom": "Le Bureau",
+      "etat": "actif",
+      "accroche": "Le fouillis des idées en cours. Post-it, notes, gribouillis.",
+      "condition": ""
+    },
+    {
+      "id": "corbeille",
+      "nom": "La Corbeille",
+      "etat": "actif",
+      "accroche": "Les brouillons froissés. Dépliez-les, certains valent le détour.",
+      "condition": ""
+    },
+    {
+      "id": "bibliotheque",
+      "nom": "La Bibliothèque",
+      "etat": "actif",
+      "accroche": "Un livre de plus sur les étagères à chaque publication.",
+      "condition": ""
+    },
+    {
+      "id": "fenetre",
+      "nom": "La Fenêtre",
+      "etat": "actif",
+      "accroche": "Par la lunette, on aperçoit l’Observatoire.",
+      "lien": "https://obs.codexmental.com",
+      "lienTexte": "Rejoindre l’Observatoire",
+      "condition": ""
+    },
+    {
+      "id": "etabli",
+      "nom": "L’Établi",
+      "etat": "actif",
+      "accroche": "Fioles, outils et prototypes. Les applis y prennent vie.",
+      "lien": "https://lab.codexmental.com",
+      "lienTexte": "Entrer au Laboratoire",
+      "condition": ""
+    },
+    {
+      "id": "liege",
+      "nom": "Le Tableau de liège",
+      "etat": "verrouille",
+      "accroche": "Les fils rouges entre les idées.",
+      "condition": "S’éclairera quand les idées commenceront à se répondre."
+    },
+    {
+      "id": "vitrine",
+      "nom": "La Vitrine",
+      "etat": "verrouille",
+      "accroche": "Le coin des récompenses, mentions et prix.",
+      "condition": "S’allumera à la première récompense."
+    },
+    {
+      "id": "invites",
+      "nom": "Le Fauteuil des invités",
+      "etat": "verrouille",
+      "accroche": "Là où s’assoient ceux qui citent ou reprennent ces idées.",
+      "condition": "Se débloquera à la première référence extérieure."
+    }
+  ]
+}
